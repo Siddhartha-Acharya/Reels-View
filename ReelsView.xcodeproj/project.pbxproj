@@ -1,0 +1,593 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C04696642C902E230087F3A3 /* ReelsViewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04696632C902E230087F3A3 /* ReelsViewApp.swift */; };
+		C04696662C902E230087F3A3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04696652C902E230087F3A3 /* ContentView.swift */; };
+		C04696682C902E240087F3A3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C04696672C902E240087F3A3 /* Assets.xcassets */; };
+		C046966B2C902E240087F3A3 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C046966A2C902E240087F3A3 /* Preview Assets.xcassets */; };
+		C04696752C902E250087F3A3 /* ReelsViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04696742C902E250087F3A3 /* ReelsViewTests.swift */; };
+		C046967F2C902E250087F3A3 /* ReelsViewUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C046967E2C902E250087F3A3 /* ReelsViewUITests.swift */; };
+		C04696812C902E250087F3A3 /* ReelsViewUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04696802C902E250087F3A3 /* ReelsViewUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C04696712C902E250087F3A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C04696582C902E230087F3A3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C046965F2C902E230087F3A3;
+			remoteInfo = ReelsView;
+		};
+		C046967B2C902E250087F3A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C04696582C902E230087F3A3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C046965F2C902E230087F3A3;
+			remoteInfo = ReelsView;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C04696602C902E230087F3A3 /* ReelsView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReelsView.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C04696632C902E230087F3A3 /* ReelsViewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelsViewApp.swift; sourceTree = "<group>"; };
+		C04696652C902E230087F3A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C04696672C902E240087F3A3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C046966A2C902E240087F3A3 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C04696702C902E250087F3A3 /* ReelsViewTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReelsViewTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C04696742C902E250087F3A3 /* ReelsViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelsViewTests.swift; sourceTree = "<group>"; };
+		C046967A2C902E250087F3A3 /* ReelsViewUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReelsViewUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C046967E2C902E250087F3A3 /* ReelsViewUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelsViewUITests.swift; sourceTree = "<group>"; };
+		C04696802C902E250087F3A3 /* ReelsViewUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReelsViewUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C046965D2C902E230087F3A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C046966D2C902E250087F3A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C04696772C902E250087F3A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C04696572C902E230087F3A3 = {
+			isa = PBXGroup;
+			children = (
+				C04696622C902E230087F3A3 /* ReelsView */,
+				C04696732C902E250087F3A3 /* ReelsViewTests */,
+				C046967D2C902E250087F3A3 /* ReelsViewUITests */,
+				C04696612C902E230087F3A3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C04696612C902E230087F3A3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C04696602C902E230087F3A3 /* ReelsView.app */,
+				C04696702C902E250087F3A3 /* ReelsViewTests.xctest */,
+				C046967A2C902E250087F3A3 /* ReelsViewUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C04696622C902E230087F3A3 /* ReelsView */ = {
+			isa = PBXGroup;
+			children = (
+				C04696632C902E230087F3A3 /* ReelsViewApp.swift */,
+				C04696652C902E230087F3A3 /* ContentView.swift */,
+				C04696672C902E240087F3A3 /* Assets.xcassets */,
+				C04696692C902E240087F3A3 /* Preview Content */,
+			);
+			path = ReelsView;
+			sourceTree = "<group>";
+		};
+		C04696692C902E240087F3A3 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C046966A2C902E240087F3A3 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		C04696732C902E250087F3A3 /* ReelsViewTests */ = {
+			isa = PBXGroup;
+			children = (
+				C04696742C902E250087F3A3 /* ReelsViewTests.swift */,
+			);
+			path = ReelsViewTests;
+			sourceTree = "<group>";
+		};
+		C046967D2C902E250087F3A3 /* ReelsViewUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C046967E2C902E250087F3A3 /* ReelsViewUITests.swift */,
+				C04696802C902E250087F3A3 /* ReelsViewUITestsLaunchTests.swift */,
+			);
+			path = ReelsViewUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C046965F2C902E230087F3A3 /* ReelsView */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C04696842C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsView" */;
+			buildPhases = (
+				C046965C2C902E230087F3A3 /* Sources */,
+				C046965D2C902E230087F3A3 /* Frameworks */,
+				C046965E2C902E230087F3A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReelsView;
+			productName = ReelsView;
+			productReference = C04696602C902E230087F3A3 /* ReelsView.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C046966F2C902E250087F3A3 /* ReelsViewTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C04696872C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsViewTests" */;
+			buildPhases = (
+				C046966C2C902E250087F3A3 /* Sources */,
+				C046966D2C902E250087F3A3 /* Frameworks */,
+				C046966E2C902E250087F3A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C04696722C902E250087F3A3 /* PBXTargetDependency */,
+			);
+			name = ReelsViewTests;
+			productName = ReelsViewTests;
+			productReference = C04696702C902E250087F3A3 /* ReelsViewTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C04696792C902E250087F3A3 /* ReelsViewUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C046968A2C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsViewUITests" */;
+			buildPhases = (
+				C04696762C902E250087F3A3 /* Sources */,
+				C04696772C902E250087F3A3 /* Frameworks */,
+				C04696782C902E250087F3A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C046967C2C902E250087F3A3 /* PBXTargetDependency */,
+			);
+			name = ReelsViewUITests;
+			productName = ReelsViewUITests;
+			productReference = C046967A2C902E250087F3A3 /* ReelsViewUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C04696582C902E230087F3A3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					C046965F2C902E230087F3A3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					C046966F2C902E250087F3A3 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = C046965F2C902E230087F3A3;
+					};
+					C04696792C902E250087F3A3 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = C046965F2C902E230087F3A3;
+					};
+				};
+			};
+			buildConfigurationList = C046965B2C902E230087F3A3 /* Build configuration list for PBXProject "ReelsView" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C04696572C902E230087F3A3;
+			productRefGroup = C04696612C902E230087F3A3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C046965F2C902E230087F3A3 /* ReelsView */,
+				C046966F2C902E250087F3A3 /* ReelsViewTests */,
+				C04696792C902E250087F3A3 /* ReelsViewUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C046965E2C902E230087F3A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C046966B2C902E240087F3A3 /* Preview Assets.xcassets in Resources */,
+				C04696682C902E240087F3A3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C046966E2C902E250087F3A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C04696782C902E250087F3A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C046965C2C902E230087F3A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C04696662C902E230087F3A3 /* ContentView.swift in Sources */,
+				C04696642C902E230087F3A3 /* ReelsViewApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C046966C2C902E250087F3A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C04696752C902E250087F3A3 /* ReelsViewTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C04696762C902E250087F3A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C046967F2C902E250087F3A3 /* ReelsViewUITests.swift in Sources */,
+				C04696812C902E250087F3A3 /* ReelsViewUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C04696722C902E250087F3A3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C046965F2C902E230087F3A3 /* ReelsView */;
+			targetProxy = C04696712C902E250087F3A3 /* PBXContainerItemProxy */;
+		};
+		C046967C2C902E250087F3A3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C046965F2C902E230087F3A3 /* ReelsView */;
+			targetProxy = C046967B2C902E250087F3A3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C04696822C902E250087F3A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C04696832C902E250087F3A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C04696852C902E250087F3A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ReelsView/Preview Content\"";
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsView";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C04696862C902E250087F3A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ReelsView/Preview Content\"";
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsView";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C04696882C902E250087F3A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsViewTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReelsView.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ReelsView";
+			};
+			name = Debug;
+		};
+		C04696892C902E250087F3A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsViewTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReelsView.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ReelsView";
+			};
+			name = Release;
+		};
+		C046968B2C902E250087F3A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsViewUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReelsView;
+			};
+			name = Debug;
+		};
+		C046968C2C902E250087F3A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = AX3TX7DP82;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Siddhartha-Acharya.ReelsViewUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReelsView;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C046965B2C902E230087F3A3 /* Build configuration list for PBXProject "ReelsView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C04696822C902E250087F3A3 /* Debug */,
+				C04696832C902E250087F3A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C04696842C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C04696852C902E250087F3A3 /* Debug */,
+				C04696862C902E250087F3A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C04696872C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsViewTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C04696882C902E250087F3A3 /* Debug */,
+				C04696892C902E250087F3A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C046968A2C902E250087F3A3 /* Build configuration list for PBXNativeTarget "ReelsViewUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C046968B2C902E250087F3A3 /* Debug */,
+				C046968C2C902E250087F3A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C04696582C902E230087F3A3 /* Project object */;
+}
